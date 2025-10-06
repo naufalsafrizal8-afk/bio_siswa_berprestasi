@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Bio Data Siswa</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Tambahan CSS untuk navbar dan footer agar langsung bisa jalan */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f2a46;
+            color: white;
+        }
+
+        nav {
+            background: #173a5a;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 40px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+        }
+
+        nav h3 {
+            margin: 0;
+            color: #fff;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            margin: 0;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #1ebbd7;
+        }
+
+        footer {
+            background: #173a5a;
+            text-align: center;
+            padding: 15px 10px;
+            margin-top: 40px;
+            box-shadow: 0 -2px 5px rgba(0,0,0,0.3);
+            font-size: 14px;
+        }
+
+        .container {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: #173a5a;
+            border-radius: 10px;
+            padding: 20px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background: #1b4d78;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .btn-nama {
+            display: inline-block;
+            margin-top: 10px;
+            background: #1b4d78;
+            color: white;
+            text-decoration: none;
+            padding: 10px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .btn-nama:hover {
+            background: #1ebbd7;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 🔹 NAVBAR -->
+    <nav>
+        <h3>SMK PGRI 2 PONOROGO</h3>
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="data-siswa.html">Data Siswa</a></li>
+            <li><a href="prestasi.html">Prestasi</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <!-- 🔹 ISI UTAMA (kode asli kamu) -->
+    <div class="container">
+        <h1>BIO DATA SISWA</h1>
+        <h2>BERPRESTASI SMK PGRI 2 PONOROGO</h2>
+
+        <div class="grid">
+            <div class="card">
+                <img src="assets/img/assetsimgandy.png" alt="Andy Wijaya">
+                <a class="btn-nama" href="assets/andy.html">Andy Wijaya</a>
+            </div>
+            <div class="card">
+                <img src="assets/img/assetsimggerren.png" alt="Gerren Mahardika">
+                <a class="btn-nama" href="assets/gerren.html">Gerren Mahardika</a>
+            </div>
+            <div class="card">
+                <img src="assets/img/assetsimgtri.png" alt="Tri Dwi Angkasa">
+                <a class="btn-nama" href="assets/tri.html">Tri Dwi Angkasa</a>
+            </div>
+            <div class="card">
+                <img src="assets/img/assetsimgsalma.png" alt="Salma Zara Azalea">
+                <a class="btn-nama" href="assets/salma.html">Salma Zara Azalea</a>
+            </div>
+            <div class="card">
+                <img src="assets/img/assetsimgrania.png" alt="Rania Putri">
+                <a class="btn-nama" href="assets/rania.html">Rania Putri</a>
+            </div>
+            <div class="card">
+                <img src="assets/img/assetsimgkeisha.png" alt="Keisha Anindita">
+                <a class="btn-nama" href="assets/keisha.html">Keisha Anindita</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 🔹 FOOTER -->
+    <footer>
+        <p>© 2025 SMK PGRI 2 Ponorogo | Dibuat oleh Tim Web Siswa Naufal</p>
+    </footer>
+
+</body>
+</html>
